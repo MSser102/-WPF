@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37314.3 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Обувь WPF", "Обувь WPF\Обувь WPF.csproj", "{05C36C60-0953-4A97-9A30-F7136B8CC4B1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{05C36C60-0953-4A97-9A30-F7136B8CC4B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{05C36C60-0953-4A97-9A30-F7136B8CC4B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{05C36C60-0953-4A97-9A30-F7136B8CC4B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{05C36C60-0953-4A97-9A30-F7136B8CC4B1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BB347358-3C87-40A4-91A2-AA54CB8CCA24}
+	EndGlobalSection
+EndGlobal
